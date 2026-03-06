@@ -1,0 +1,25 @@
+d:\MutliModalRag\venv\Lib\site-packages\huggingface_hub\file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 90.87 MB. The target location C:\Users\kanav bansal\.cache\huggingface\hub\models--cross-encoder--ms-marco-MiniLM-L-6-v2\blobs only has 0.00 MB free disk space.
+  warnings.warn(
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+INFO:     Will watch for changes in these directories: ['D:\\MutliModalRag\\backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [30292] using WatchFiles
+d:\MutliModalRag\venv\Lib\site-packages\huggingface_hub\file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 90.87 MB. The target location C:\Users\kanav bansal\.cache\huggingface\hub\models--cross-encoder--ms-marco-MiniLM-L-6-v2\blobs only has 4.87 MB free disk space.
+  warnings.warn(
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+d:\MutliModalRag\venv\Lib\site-packages\huggingface_hub\file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 90.87 MB. The target location C:\Users\kanav bansal\.cache\huggingface\hub\models--cross-encoder--ms-marco-MiniLM-L-6-v2\blobs only has 9.34 MB free disk space.
+  warnings.warn(
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+INFO:     Started server process [30912]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FF98D5CC1BD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF98F07E8D7  Unknown               Unknown  Unknown
+ntdll.dll          00007FF9901EC53C  Unknown               Unknown  Unknown
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FF98D5CC1BD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF98F07E8D7  Unknown               Unknown  Unknown
+ntdll.dll          00007FF9901EC53C  Unknown               Unknown  Unknown

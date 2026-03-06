@@ -1,0 +1,24 @@
+Loading embeddings...
+Ingesting documents from uploads folder...
+Loading attention-is-all-you-need-3pb052u6w8.pdf...
+Loading Jd 7 - SkyHigh Security.pdf...
+Created 72 chunks. Building fresh FAISS index...
+Loading Cross-Encoder re-ranker...
+Failed to load re-ranker: [Errno 28] No space left on device
+
+--- Starting Evaluation ---
+
+[Query 1]: What is the role of self-attention in the Transformer architecture?
+Expected Source: attention-is-all-you-need-3pb052u6w8.pdf
+Retrieved Sources (Top 3): ['attention-is-all-you-need-3pb052u6w8.pdf', 'attention-is-all-you-need-3pb052u6w8.pdf', 'attention-is-all-you-need-3pb052u6w8.pdf']
+Precision@3: 1.00 | Recall@3: 1.00 | MRR: 1.00
+
+[Query 2]: What are the requirements for the software engineer role in this job description?
+Expected Source: Jd 7 - SkyHigh Security.pdf
+Retrieved Sources (Top 3): ['Jd 7 - SkyHigh Security.pdf', 'Jd 7 - SkyHigh Security.pdf', 'Jd 7 - SkyHigh Security.pdf']
+Precision@3: 1.00 | Recall@3: 1.00 | MRR: 1.00
+
+=== FINAL RESULTS ===
+Average Precision@3: 1.0000
+Average Recall@3:    1.0000
+Mean Reciprocal Rank (MRR): 1.0000

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Futuristic Study Assistant</title>
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;700&display=swap"
+    rel="stylesheet">
+  <!-- Icon Font -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Markdown Parser -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+  <!-- Background Effects -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <i class="fa-solid fa-atom pulse-icon"></i>
+          <span class="brand-text">NeuRAG</span>
+        </div>
+        <button class="icon-btn close-sidebar-btn" id="closeSidebarBtn">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+      </div>
+
+      <div class="sidebar-content">
+        <button class="new-chat-btn">
+          <i class="fa-solid fa-plus"></i> New Session
+        </button>
+
+        <div class="nav-section">
+          <h3>Recent Studies</h3>
+          <ul class="history-list" id="historyList">
+            <!-- Dynamically populated by main.js upon file upload -->
+          </ul>
+        </div>
+
+        <div class="nav-section">
+          <h3>Knowledge Base</h3>
+          <div class="upload-zone" id="uploadZone">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <span>Drop documents here</span>
+            <small>PDF or Image</small>
+          </div>
+          <input type="file" id="pdfUploadInput" accept=".pdf,image/png,image/jpeg,image/jpg" style="display: none;">
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="top-header">
+        <button class="icon-btn toggle-sidebar-btn" id="toggleSidebarBtn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="header-title">
+          <h2 id="mainHeaderTitle">No Document Selected</h2>
+          <span class="status-badge"><i class="fa-solid fa-circle-check"></i> RAG Active</span>
+        </div>
+        <div class="header-actions">
+          <button class="icon-btn" id="generateNotesBtn" title="Generate short notes for this document">
+            <i class="fa-solid fa-file-signature"></i>
+          </button>
+          <button class="icon-btn"><i class="fa-solid fa-gear"></i></button>
+          <div class="user-avatar">
+            <img src="https://ui-avatars.com/api/?name=User&background=0D8ABC&color=fff" alt="User">
+          </div>
+        </div>
+      </header>
+
+      <!-- Chat Area -->
+      <div class="chat-container" id="chatContainer">
+        <!-- Hero State (Initial state) -->
+        <div class="hero-section" id="heroSection">
+          <div class="hero-icon-wrapper">
+            <i class="fa-solid fa-brain hero-icon"></i>
+          </div>
+          <h1>How can I help you study today?</h1>
+          <p>Upload a document, paste an image, or just ask a question.</p>
+          <div class="suggestion-chips">
+            <button class="chip">Explain Quantum Entanglement</button>
+            <button class="chip">Summarize this PDF</button>
+            <button class="chip">Quiz me on Chapter 4</button>
+            <button class="chip" style="border-color: var(--accent-primary);">Find learning resources for Machine
+              Learning</button>
+          </div>
+        </div>
+
+        <!-- Chat Messages (Populated by JS) -->
+        <div class="chat-messages" id="chatMessages"></div>
+      </div>
+
+      <!-- Input Area -->
+      <div class="input-wrapper">
+        <div class="input-container">
+          <button class="icon-btn attach-btn" title="Attach file">
+            <i class="fa-solid fa-paperclip"></i>
+          </button>
+          <div class="textarea-wrapper">
+            <textarea id="chatInput" placeholder="Message your study assistant..." rows="1"></textarea>
+          </div>
+          <button class="icon-btn mic-btn" title="Voice Input">
+            <i class="fa-solid fa-microphone"></i>
+          </button>
+          <button class="send-btn" id="sendBtn" title="Send">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+        <div class="input-footer">
+          Study Assistant can make mistakes. Consider verifying important information.
+        </div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

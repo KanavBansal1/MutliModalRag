@@ -1,0 +1,45 @@
+@import './styles/variables.css';
+@import './styles/layout.css';
+@import './styles/components.css';
+@import './styles/animations.css';
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Background Glow Effects */
+.bg-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: 0;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.bg-glow-1 {
+  top: -200px;
+  left: -200px;
+  background: radial-gradient(circle, var(--accent-primary), transparent 70%);
+}
+
+.bg-glow-2 {
+  bottom: -200px;
+  right: -200px;
+  background: radial-gradient(circle, var(--accent-secondary), transparent 70%);
+}

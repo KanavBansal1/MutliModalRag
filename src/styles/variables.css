@@ -1,0 +1,49 @@
+:root {
+    /* Futuristic Color Palette */
+    --bg-dark: #05050A;
+    /* Deep space black */
+    --bg-surface: rgba(18, 18, 28, 0.6);
+    /* Glassy surface */
+    --bg-surface-hover: rgba(30, 30, 45, 0.8);
+
+    --accent-primary: #00E5FF;
+    /* Cyan neon */
+    --accent-secondary: #7000FF;
+    /* Deep purple neon */
+    --accent-tertiary: #FF00E5;
+    /* Pink neon */
+
+    --text-primary: #FFFFFF;
+    --text-secondary: rgba(255, 255, 255, 0.6);
+    --text-muted: rgba(255, 255, 255, 0.4);
+
+    --border-glass: rgba(255, 255, 255, 0.08);
+    --border-glow: rgba(0, 229, 255, 0.3);
+
+    --success: #00FF9D;
+    --warning: #FFB800;
+    --error: #FF3366;
+
+    /* Typography */
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Shadows and Effects */
+    --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    --glass-blur: blur(12px);
+    --glow-primary: 0 0 15px rgba(0, 229, 255, 0.5);
+    --glow-secondary: 0 0 15px rgba(112, 0, 255, 0.5);
+
+    /* Layout */
+    --sidebar-width: 280px;
+    --header-height: 70px;
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-pill: 9999px;
+
+    /* Transitions */
+    --transition-fast: 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+    --transition-normal: 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+    --transition-slow: 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
